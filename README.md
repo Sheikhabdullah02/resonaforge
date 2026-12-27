@@ -1,4 +1,4 @@
-# Resonaforge
+# Resonaforge: a patch antenna in HFSS and a Colpitts oscillator
 
 Two radio circuits designed and simulated from first principles: a 2.5 GHz patch antenna in Ansys HFSS and a Colpitts oscillator in Multisim.
 
