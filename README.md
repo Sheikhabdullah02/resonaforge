@@ -35,4 +35,11 @@ Doubling one capacitor lowers the frequency almost exactly as the theory predict
 | `patch-antenna-2p5ghz.aedt` | Antenna model for Ansys Electronics Desktop 2025 R2 |
 | `figures/` | Circuits, waveforms and radiation patterns |
 
-These are simulations. Neither design has been built or measured.
+## Open it
+
+Open `patch-antenna-2p5ghz.aedt` in Ansys Electronics Desktop 2025 R2 or later, then run **Analyze All** to simulate it. The Multisim file for the oscillator is not included, so its circuit and waveforms are pictures only.
+
+## Limits
+
+- These are simulations. Neither design has been built or measured.
+- The antenna misses its bandwidth target.
